@@ -12,7 +12,7 @@ pull_request_rules:
       - author=gvolpe
       - title~=(?i)Update
       - body~=(?i)Configure Scala Steward for your repository
-      - "status-success=Build (graalvm11-ce)"
+      - "check-success=Build (graalvm11-ce)"
     actions:
       merge:
         method: merge
